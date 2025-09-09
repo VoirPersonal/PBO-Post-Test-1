@@ -1,5 +1,8 @@
 # PBO-Post-Test-1
-Program Bank Sampah adalah aplikasi sederhana berbasis Java yang memungkinkan pengelolaan data sampah secara digital. Pada program ini menerapkan konsep CRUD (Create, Read, Update, Delete) untuk mengelola data jenis dan berat sampah yang disimpan dalam sistem.
+<br/> **Nama: Fikri Abiyyu Rahman**
+<br/> **NIM: 2409116063**
+<br/>
+<br/> Program Bank Sampah adalah aplikasi sederhana berbasis Java yang memungkinkan pengelolaan data sampah secara digital. Pada program ini menerapkan konsep CRUD (Create, Read, Update, Delete) untuk mengelola data jenis dan berat sampah yang disimpan dalam sistem.
 
 # Alur Program
 Program ini dirancang dengan menggunakan perulangan agar dapat memastikan pengguna dapat berinteraksi tanpa harus menjalankan program berulang kali setiap kali telah menyelesaikan satu operasi.
